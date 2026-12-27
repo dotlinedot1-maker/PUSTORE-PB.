@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUSTORE — AI App Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">P</span> PUSTORE</a>
+    <span class="tag">YOUR IDEAS. YOUR APPS.</span>
+  </header>
+
+  <main class="hero">
+    <div class="eyebrow">AI-POWERED APP BUILDER</div>
+    <h1>Build something<br><span>amazing.</span></h1>
+    <p class="intro">Turn your app idea into a plan. PUSTORE is being built to make app creation easier for everyone.</p>
+
+    <section class="builder-card" aria-labelledby="builder-title">
+      <h2 id="builder-title">What do you want to create?</h2>
+      <label for="idea">Describe your app idea</label>
+      <textarea id="idea" rows="4" placeholder="Example: A simple app to track my reading goals..."></textarea>
+      <button id="buildButton" type="button">Create my app plan <span aria-hidden="true">→</span></button>
+      <p class="hint">Demo preview: this creates a simple plan in your browser. It does not generate or publish an app yet.</p>
+      <div id="result" class="result" role="status" aria-live="polite" hidden></div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> PUSTORE · Made for curious creators</footer>
+  <script src="app.js"></script>
+</body>
+</html>
